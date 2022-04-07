@@ -19,8 +19,8 @@
 ![node](https://user-images.githubusercontent.com/88643636/162182205-8416c21c-ef8b-4b04-9867-a6c1e7cc350a.png)
 
 ## 7. Add your bot token by clicking the lock icon:
-key = token
-value = your bot token here
+### key = token
+### value = your bot token here<br>
 ![token](https://user-images.githubusercontent.com/88643636/162191666-955a8b9c-6ff9-422d-9f37-a9cceb4cfeed.png)
 
 
