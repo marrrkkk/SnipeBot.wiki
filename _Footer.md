@@ -1,1 +1,0 @@
-### If you encounter any errors or problem join my [Support Server](https://discord.gg/Pw9FF6KYaH)
