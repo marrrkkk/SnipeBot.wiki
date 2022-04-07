@@ -31,10 +31,21 @@
 ![start](https://user-images.githubusercontent.com/88643636/162183694-f4995463-727d-4fef-a32c-f1d12a459361.png)
 
 ## 9. Then press the *Run* button, wait for the installation and it should work<br>
-![Screenshot 2022-04-07 190012](https://user-images.githubusercontent.com/88643636/162184613-a79f65f7-4a79-4bb6-a075-3ed053669b7f.png)
+![ok](https://user-images.githubusercontent.com/88643636/162187246-f9f5b7f2-b328-47ee-a0e8-5de0e019541d.png)
 
-## 10. Of course it's not done yet we have to host our bot inorder to work 24/7
+## 10. Of course it's not done yet we need to host our bot in order to work 24/7, to host your bot go to [Uptime Robot](https://uptimerobot.com/) and create an account<br>
+![robot](https://user-images.githubusercontent.com/88643636/162185848-ace65447-00f4-4d83-adcf-30cc71f1ed15.png)
 
+## 11. After creating an account click on *Add new monitor*<br>
+![add](https://user-images.githubusercontent.com/88643636/162186169-164b0a7a-8a9f-43a8-9e45-d600a41a786a.png)
 
+## 12. Go back to [Replit](https://replit.com/~) and copy your bot url<br>
+![url](https://user-images.githubusercontent.com/88643636/162187873-ae9ec913-1115-41f3-bcbc-39a04f156bb0.png)
 
+## 13. Back to [Uptime Robot](https://uptimerobot.com/) and fill in the requirements
+### Monitor: HTTPS
+### Name: Your botname here
+### Url(or IP): Paste the url you copy from Replit
+## and then click *Create Monitor* and it's done.
+![fillup](https://user-images.githubusercontent.com/88643636/162188540-70d015c6-0134-4732-9641-b2dc230dc73c.png)
 
