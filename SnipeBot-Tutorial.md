@@ -20,7 +20,8 @@
 
 ## 7. Add your bot token by clicking the lock icon:
 ### key = token
-### value = your bot token here<br>
+### value = your bot token here
+## Then click *Add new secret*<br>
 ![token](https://user-images.githubusercontent.com/88643636/162191666-955a8b9c-6ff9-422d-9f37-a9cceb4cfeed.png)
 
 
